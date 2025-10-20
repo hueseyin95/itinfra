@@ -1,0 +1,14 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: Launch an EC2 instance in eu-west-1
+
+Resources:
+  MyEC2Instance:
+    Type: AWS::EC2::Instance
+    Properties:
+      ImageId: ami-08c27525be1021216   # AMI
+      InstanceType: t2.micro           # Type
+      SecurityGroupIds:
+        - sg-01c48d3bdf65f96c0         # Security Group
+      Tags:
+        - Key: Name
+          Value: MyEC2Instance
